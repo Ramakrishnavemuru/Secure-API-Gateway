@@ -1,0 +1,1 @@
+Download JSON reports from the Security Tests dashboard or `GET /api/v1/security/testing/runs/{uuid}/report`. `example-local-run.json` is a sanitized report captured from a real 26-check localhost run; it does not contain tokens or credentials.

@@ -1,0 +1,1 @@
+Phase 2's bounded local engine and independent proof-of-concept scripts live here. See `../docs/security-testing.md` for the workflow and `../backend/tests/test_security_testing.py` for regression coverage.
